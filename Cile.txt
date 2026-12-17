@@ -1,0 +1,5 @@
+Cíle:
+	1: Vytvořit funkční řešič Vigenérovy šifry.
+		1. Provedení Kasiskiho metody (Zjištění délky klíče) na uživatelem zadaný text.
+		2. Frekvenční analýza a dořazení do sloupců.
+	2: Optimalizace programu pro menší zátěž a možnost vyhledávat na kratších vzorcích textu.
